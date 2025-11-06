@@ -2,11 +2,6 @@
 
 A new Flutter project.
 
-## Getting Started
-
-jalankan di gitbash perintah
-```bash
-flutter pub get
 ```
 
 This project is a starting point for a Flutter application.
